@@ -5,7 +5,7 @@ Original hack by BroDute.
 Do NOT use this hack without MarioHunt!
 
 # Star Category Recommendation:
-## Default -
+## Default
 * 1 runner: 9-12 stars,
 2 runners: 12-16 stars,
 3 runners: 16-20 stars,
