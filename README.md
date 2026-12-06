@@ -1,6 +1,6 @@
 # Study Guide for the Hack: https://youtu.be/3cOOkpr35EQ
 
-Proper credits to Isaac0-dev, and Fearl.
+Proper credits to ColbyRayz!, Isaac0-dev, and Fearl.
 Original hack by BroDute.
 Do NOT use this hack without MarioHunt!
 
